@@ -1,8 +1,7 @@
 "use strict";
 
 const API_CALL_URL_CONSTRUCT = 'https://api.openweathermap.org/data/2.5/weather?q=Dnipro,ua&appid={api_key}&mode={mode}';
-
-const API_KEY = process.env.WEATHER_API_KEY || '';
+const API_KEY = 'ddc167e13cc58343da91d96a37a10574' || false;
 const LAT = 48.447751;
 const LON = 35.0425421;
 const MODE = 'html';
