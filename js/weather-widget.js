@@ -1,17 +1,8 @@
 "use strict";
 
-// window.env = {
-//    API_BASE_URL: "4e5f7ab02c1ebb78b12379e693c890ce"
-// };
-//
-// // 4e5f7ab02c1ebb78b12379e693c890ce
-// // documentation: https://openweathermap.org/api/one-call-3
-// const API_CALL_URL_CONSTRUCT =
-//     'https://api.openweathermap.org/data/2.5/onecall?q=Dnipro,ua&exclude={part}&appid={api_key}&mode={mode}';
-
 const API_CALL_URL_CONSTRUCT = 'https://api.openweathermap.org/data/2.5/weather?q=Dnipro,ua&appid={api_key}&mode={mode}';
 
-const API_KEY = 'ddc167e13cc58343da91d96a37a10574' || false;
+const API_KEY = process.env.WEATHER_API_KEY || '';
 const LAT = 48.447751;
 const LON = 35.0425421;
 const MODE = 'html';
