@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Play", sans-serif;
+    line-height: 1.2;
+    font-size: 18px;
+    background-color: #adffdf;
+    height: 100vh;
+}
+
+#weather-widget {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    font-size: 5rem;
+}
+
+.error-load {
+    color: #dc4242;
+}
+
+.reload-weather {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    cursor: pointer;
+}
+
+.reload-weather:hover {
+    opacity: 0.7;
+}
+
+.reload-weather.loading img {
+    opacity: 0.5;
+}
